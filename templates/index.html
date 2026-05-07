@@ -1,0 +1,19 @@
+
+<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8"><title>Resume Agent</title></head>
+<body>
+<h1>AI简历优化 Agent</h1>
+<form method="post">
+<textarea name="jd" rows="8" cols="80" placeholder="粘贴岗位JD"></textarea><br><br>
+<textarea name="resume" rows="8" cols="80" placeholder="粘贴简历"></textarea><br><br>
+<button type="submit">分析</button>
+</form>
+
+{% if result %}
+<h2>匹配度: {{ result.score }}%</h2>
+<p>关键词: {{ result.keywords }}</p>
+<p>已匹配: {{ result.matched }}</p>
+{% endif %}
+</body>
+</html>
